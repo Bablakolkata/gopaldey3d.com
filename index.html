@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gopal Dey | 3D Industrial &amp; Machinery Animation</title>
+<meta name="description" content="Gopal Dey — 3D industrial and machinery animator. Photoreal product videos from CAD files, 3D product models and renders, and AI promo videos for factories and real estate. Animating since 1995.">
+<meta property="og:title" content="Gopal Dey | 3D Industrial &amp; Machinery Animation">
+<meta property="og:description" content="Photoreal 3D animation of machines from CAD, product renders and AI promo videos. Animating since 1995.">
+<meta property="og:image" content="img/pump-3-cutaway.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111418'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23f08a24'%3EGD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e1114; --bg2:#151a1f; --card:#1a2026; --line:#2a323a;
+  --text:#e9edf1; --muted:#9aa6b2; --accent:#f08a24; --accent2:#ffb15e;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+section{padding:96px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(28px,4vw,42px);margin:14px 0 12px}
+.sec-head p{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:6px;font-weight:600;font-size:15px;transition:.2s}
+.btn-primary{background:var(--accent);color:#16110a}
+.btn-primary:hover{background:var(--accent2)}
+.btn-wa{background:#25d366;color:#08210f}.btn-wa:hover{background:#4be07f}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;color:#08210f;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.4);transition:transform .2s}.wa-float:hover{transform:scale(1.08)}.wa-float svg{width:30px;height:30px}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent2)}
+
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(14,17,20,.94);backdrop-filter:blur(8px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:Archivo,sans-serif;font-weight:800;font-size:20px;letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:14px;font-weight:500}
+.nav ul a{color:#cfd6dd}
+.nav ul a:hover{color:var(--accent2)}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 90px;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,17,20,.78) 0%,rgba(14,17,20,.35) 55%,rgba(14,17,20,0) 80%),linear-gradient(180deg,rgba(14,17,20,.35) 0%,rgba(14,17,20,.25) 40%,rgba(14,17,20,.92) 88%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(36px,6.4vw,76px);font-weight:800;max-width:900px;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:clamp(16px,1.6vw,19px);color:#d3dae1;max-width:640px;margin-bottom:34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:64px;max-width:860px}
+.stats div{background:rgba(21,26,31,.85);padding:18px 20px}
+.stats b{display:block;font-family:Archivo,sans-serif;font-size:26px;color:#fff}
+.stats span{font-size:13px;color:var(--muted)}
+
+/* showreels */
+.reels{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.reel{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.reel video{width:100%;aspect-ratio:16/9;background:#000}
+.reel .meta{padding:20px 22px 24px}
+.reel h3{font-size:20px;margin-bottom:6px}
+.reel p{color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);border:1px solid rgba(240,138,36,.4);border-radius:4px;padding:3px 8px;margin-bottom:10px}
+
+/* services */
+.services{background:var(--bg2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.svc img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.svc .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.svc h3{font-size:21px;margin-bottom:10px}
+.svc p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.svc ul{list-style:none;font-size:14.5px;margin-bottom:22px}
+.svc li{padding:7px 0 7px 22px;border-top:1px solid var(--line);position:relative}
+.svc li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border:2px solid var(--accent);border-radius:2px}
+.svc .btn{margin-top:auto;align-self:flex-start;padding:11px 18px;font-size:14px}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filters button{background:transparent;border:1px solid var(--line);color:var(--muted);padding:9px 16px;border-radius:30px;font:500 14px Inter,sans-serif;cursor:pointer}
+.filters button.on,.filters button:hover{border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.item{position:relative;border-radius:10px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:16/10;border:1px solid var(--line)}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.item:hover img{transform:scale(1.04)}
+.item .cap{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:14px;font-weight:600}
+.item .cap small{display:block;font-weight:400;color:#b9c3cc;font-size:12px}
+.item .play{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:rgba(240,138,36,.92);display:grid;place-items:center}
+.item .play::before{content:"";border-left:13px solid #16110a;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.item.hide{display:none}
+.nda{margin-top:30px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--bg2);color:#c7cfd7;font-size:15px;border-radius:0 8px 8px 0}
+
+/* process */
+.process{background:var(--bg2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.step::before{counter-increment:s;content:"0" counter(s);font:800 30px Archivo,sans-serif;color:var(--accent)}
+.step h3{font-size:18px;margin:12px 0 8px}
+.step p{color:var(--muted);font-size:14.5px}
+.formats{margin-top:28px;color:var(--muted);font-size:14.5px}
+.formats b{color:#dfe5ea;font-weight:600}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.about p{color:#c9d1d8;margin-bottom:16px}
+.portrait{margin:0 0 36px;max-width:340px}.portrait img{width:100%;border-radius:12px;border:1px solid var(--line)}.portrait figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
+.timeline{border-left:2px solid var(--line);padding-left:26px}
+.tl{position:relative;padding-bottom:28px}
+.tl::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl .yr{font:700 13px Inter,sans-serif;color:var(--accent);letter-spacing:.06em}
+.tl h3{font-size:17px;margin:4px 0 6px}
+.tl p{color:var(--muted);font-size:14.5px;margin:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tools span{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:30px;color:#c9d1d8}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--bg) 0%,#13181d 100%);border-top:1px solid var(--line)}
+.contact-box{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.contact h2{font-size:clamp(30px,4.4vw,48px);margin:14px 0 16px}
+.contact p{color:var(--muted);margin-bottom:28px}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:600;transition:.2s}
+.links a:hover{border-color:var(--accent)}
+.links a span{color:var(--muted);font-weight:400;font-size:14px}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,7,9,.94);display:none;align-items:center;justify-content:center;padding:60px 20px 40px}
+.lb.open{display:flex}
+.lb-inner{max-width:1400px;width:100%;text-align:center}
+.lb img,.lb video{max-height:80vh;margin:0 auto;border-radius:6px}
+.lb video{width:100%;max-width:1280px;background:#000}
+.lb .lb-cap{margin-top:14px;color:#cfd6dd;font-size:15px}
+.lb button{position:absolute;background:rgba(255,255,255,.08);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb button:hover{background:var(--accent);color:#16110a}
+.lb .x{top:14px;right:14px}
+.lb .prev{left:14px;top:50%;transform:translateY(-50%)}
+.lb .next{right:14px;top:50%;transform:translateY(-50%)}
+
+@media (max-width:960px){
+  .svc-grid,.reels{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .about-grid,.contact-box{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  section{padding:68px 0}
+  .menu-btn{display:block}
+  .nav ul{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:rgba(14,17,20,.98);border-bottom:1px solid var(--line)}
+  .nav ul.show{display:flex}
+  .nav ul li a{display:block;padding:15px 16px;border-top:1px solid var(--line)}
+  .grid,.steps{grid-template-columns:1fr}
+  .hero{padding-bottom:60px}
+  .lb .prev,.lb .next{top:auto;bottom:16px;transform:none}
+  footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="logo">GOPAL <span>DEY</span></a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav ul').classList.toggle('show')">&#9776;</button>
+    <ul>
+      <li><a href="#showreels">Showreels</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <video autoplay muted loop playsinline poster="img/gearbox-hero-sm.jpg">
+    <source src="video/hero-loop.mp4" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <div class="eyebrow">3D Industrial &amp; Machinery Animation</div>
+    <h1>Your machine, from CAD file to <em>photoreal film.</em></h1>
+    <p>I turn engineering CAD into clear, photoreal 3D animations, cutaways and renders that show buyers exactly how your product works. Plus AI promo videos for factories and real estate.</p>
+    <div class="ctas">
+      <a href="#showreels" class="btn btn-primary">&#9654;&nbsp; Watch showreel</a>
+      <a href="#contact" class="btn btn-ghost">Discuss your project</a>
+    </div>
+    <div class="stats">
+      <div><b>1995</b><span>Animating since</span></div>
+      <div><b>30+ yrs</b><span>Freelance &amp; studio</span></div>
+      <div><b>CAD &rarr; 3D</b><span>STEP, IGES, SolidWorks</span></div>
+      <div><b>4K</b><span>Delivery available</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="showreels">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Showreels</div>
+      <h2>See the work in motion</h2>
+      <p>Two short reels: real client 3D animation work, and AI-generated promo films for factories, products and real estate.</p>
+    </div>
+    <div class="reels">
+      <div class="reel">
+        <video controls preload="none" playsinline poster="img/showreel-cover.jpg"><source src="video/showreel-3d.mp4" type="video/mp4"></video>
+        <div class="meta"><span class="tag">3D Animation</span><h3>Industrial 3D Showreel</h3><p>Gearboxes, pulverizers and machinery: assembly, cutaway and mechanism animations from client projects. 37 seconds.</p></div>
+      </div>
+      <div class="reel">
+        <video controls preload="none" playsinline poster="img/showreel-ai-poster.jpg"><source src="video/showreel-ai.mp4" type="video/mp4"></video>
+        <div class="meta"><span class="tag">AI Video</span><h3>AI Promo Video Showreel</h3><p>A real estate township film, a hybrid 3D + AI compressor launch and a factory profile. 52 seconds.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Services</div>
+      <h2>What I can make for you</h2>
+      <p>Each project is quoted on its scope. Send your files or a short brief and I'll reply with a clear plan, timeline and price.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <img src="img/pulverizer-sm.jpg" alt="Pulverizer grinding mechanism animation" loading="lazy">
+        <div class="body">
+          <h3>3D Machine Animation from CAD</h3>
+          <p>Photoreal product films that explain how your machine is built and how it works.</p>
+          <ul><li>Assembly &amp; exploded views</li><li>Cutaways showing internal mechanism</li><li>Hero beauty shots for launches and trade fairs</li><li>Optional titles, music and voice-over</li></ul>
+          <a href="#contact" class="btn btn-ghost">Get a quote</a>
+        </div>
+      </div>
+      <div class="svc">
+        <img src="img/gearmotor-3-cutaway-sm.jpg" alt="Gear motor cutaway render" loading="lazy">
+        <div class="body">
+          <h3>3D Product Model &amp; Photoreal Renders</h3>
+          <p>Clean 3D models and studio renders for catalogues, websites and sales decks.</p>
+          <ul><li>Hero, white-background and cutaway renders</li><li>Modeled from CAD, drawings or photos</li><li>Exploded and macro detail shots</li><li>Source files on request</li></ul>
+          <a href="#contact" class="btn btn-ghost">Get a quote</a>
+        </div>
+      </div>
+      <div class="svc">
+        <img src="img/ai-factory-bottling-line-sm.jpg" alt="AI-generated factory bottling line" loading="lazy">
+        <div class="body">
+          <h3>AI Promo Videos</h3>
+          <p>Fast, cinematic promo films for factories, products and real estate projects.</p>
+          <ul><li>30, 60 or 90 second films</li><li>16:9 for web, 9:16 for social</li><li>Hybrid: real 3D product + AI environment</li><li>Script to final edit</li></ul>
+          <a href="#contact" class="btn btn-ghost">Get a quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Selected Work</div>
+      <h2>Portfolio</h2>
+      <p>Click any item to view it full size.</p>
+    </div>
+    <div class="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="anim">3D Animation</button>
+      <button data-f="render">Product Renders</button>
+      <button data-f="ai">AI Video</button>
+    </div>
+    <div class="grid" id="grid">
+      <div class="item" data-c="anim" data-video="video/pulverizer.mp4"><img src="img/pulverizer-sm.jpg" alt="" loading="lazy"><i class="play"></i><div class="cap">Pulverizer: Inside the Grinding Mechanism<small>3D animation · client project</small></div></div>
+      <div class="item" data-c="anim" data-video="video/gearbox-cad2life.mp4"><img src="img/gearbox-cad2life-poster.jpg" alt="" loading="lazy"><i class="play"></i><div class="cap">Gearbox: CAD to Life<small>3D animation · exploded assembly</small></div></div>
+      <div class="item" data-c="anim" data-video="video/gearbox-hero.mp4"><img src="img/gearbox-hero-sm.jpg" alt="" loading="lazy"><i class="play"></i><div class="cap">Planetary Gearbox: Macro Hero Shot<small>3D animation</small></div></div>
+      <div class="item" data-c="anim" data-video="video/compressor-cutaway.mp4"><img src="img/compressor-cutaway-poster.jpg" alt="" loading="lazy"><i class="play"></i><div class="cap">Air Compressor: Piston in Motion<small>3D animation · cutaway</small></div></div>
+      <div class="item" data-c="anim" data-video="video/compressor-explode.mp4"><img src="img/compressor-explode-poster.jpg" alt="" loading="lazy"><i class="play"></i><div class="cap">Air Compressor: Exploded Assembly<small>3D animation</small></div></div>
+
+      <div class="item" data-c="render" data-full="img/compressor-4-explode.jpg"><img src="img/compressor-4-explode-sm.jpg" alt="" loading="lazy"><div class="cap">Reciprocating Air Compressor<small>Exploded view</small></div></div>
+      <div class="item" data-c="render" data-full="img/compressor-3-cutaway.jpg"><img src="img/compressor-3-cutaway-sm.jpg" alt="" loading="lazy"><div class="cap">Reciprocating Air Compressor<small>Cutaway</small></div></div>
+      <div class="item" data-c="render" data-full="img/pump-3-cutaway.jpg"><img src="img/pump-3-cutaway-sm.jpg" alt="" loading="lazy"><div class="cap">Centrifugal Pump<small>Cutaway</small></div></div>
+      <div class="item" data-c="render" data-full="img/pump-1-hero.jpg"><img src="img/pump-1-hero-sm.jpg" alt="" loading="lazy"><div class="cap">Centrifugal Pump<small>Hero render</small></div></div>
+      <div class="item" data-c="render" data-full="img/gearmotor-3-cutaway.jpg"><img src="img/gearmotor-3-cutaway-sm.jpg" alt="" loading="lazy"><div class="cap">Industrial Gear Motor<small>Cutaway</small></div></div>
+      <div class="item" data-c="render" data-full="img/hydrauliccylinder-3-cutaway.jpg"><img src="img/hydrauliccylinder-3-cutaway-sm.jpg" alt="" loading="lazy"><div class="cap">Hydraulic Cylinder<small>Cutaway</small></div></div>
+      <div class="item" data-c="render" data-full="img/valve-3-cutaway.jpg"><img src="img/valve-3-cutaway-sm.jpg" alt="" loading="lazy"><div class="cap">Ball Valve<small>Cutaway</small></div></div>
+      <div class="item" data-c="render" data-full="img/pressuregauge-3-macro.jpg"><img src="img/pressuregauge-3-macro-sm.jpg" alt="" loading="lazy"><div class="cap">Pressure Gauge<small>Macro detail</small></div></div>
+
+      <div class="item" data-c="ai" data-full="img/ai-realestate-township.jpg"><img src="img/ai-realestate-township-sm.jpg" alt="" loading="lazy"><div class="cap">Luxury Township, Mumbai<small>AI video · real estate</small></div></div>
+      <div class="item" data-c="ai" data-full="img/ai-realestate-interior.jpg"><img src="img/ai-realestate-interior-sm.jpg" alt="" loading="lazy"><div class="cap">Township Amenities<small>AI video · real estate</small></div></div>
+      <div class="item" data-c="ai" data-full="img/ai-factory-bottling-line.jpg"><img src="img/ai-factory-bottling-line-sm.jpg" alt="" loading="lazy"><div class="cap">Beverage Factory Profile<small>AI video · sample brand</small></div></div>
+      <div class="item" data-c="ai" data-full="img/ai-factory-exterior.jpg"><img src="img/ai-factory-exterior-sm.jpg" alt="" loading="lazy"><div class="cap">Factory Exterior<small>AI video · sample brand</small></div></div>
+      <div class="item" data-c="ai" data-full="img/ai-compressor-cutaway.jpg"><img src="img/ai-compressor-cutaway-sm.jpg" alt="" loading="lazy"><div class="cap">Compressor Launch Film<small>Hybrid 3D + AI · sample brand</small></div></div>
+    </div>
+    <div class="nda">Much of my client work (machine parts manufacturing, construction materials and more) is under NDA and can't be posted publicly. I'm happy to show it privately, watermarked, when you get in touch.</div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">How it works</div>
+      <h2>From your files to finished video</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Brief &amp; files</h3><p>Send your CAD files, drawings or photos and tell me what the video needs to show.</p></div>
+      <div class="step"><h3>Plan &amp; quote</h3><p>You get a shot plan, delivery date and a fixed price before any work starts.</p></div>
+      <div class="step"><h3>Build &amp; preview</h3><p>I prepare models, materials and animation, and share previews for your feedback.</p></div>
+      <div class="step"><h3>Final delivery</h3><p>Full HD or 4K video, stills and source files as agreed, with revisions included.</p></div>
+    </div>
+    <p class="formats"><b>CAD formats I work with:</b> STEP, IGES, STL, OBJ, FBX and SolidWorks exports. Files are kept confidential and NDAs are welcome.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about">
+      <div class="eyebrow">About</div>
+      <h2 style="font-size:clamp(28px,4vw,42px);margin:14px 0 22px">Gopal Dey, animator since 1995</h2>
+      <p>I'm a freelance 3D animator and video producer based in India, working with manufacturers, agencies and developers. Today my focus is industrial products: machines, mechanisms and the materials that build factories and homes.</p>
+      <p>I started with traditional hand-drawn animation and illustration, ran my own production studio for eight years, and have been creating 3D and video work independently since 2007. That background means I can handle a project end to end, from script and storyboard to final edit.</p>
+      <p>Past clients include makers of augers and drill machines, grinding machinery, medical instruments and construction materials, and I work white-label for agencies.</p>
+      <div class="tools"><span>Blender</span><span>After Effects</span><span>Photoshop</span><span>Illustrator</span><span>CAD to 3D</span><span>Generative AI video</span></div>
+    </div>
+    <div>
+    <figure class="portrait"><img src="img/gopal-dey.jpg" alt="Gopal Dey, 3D industrial animator" loading="lazy"><figcaption>Gopal Dey · Kolkata, India</figcaption></figure>
+    <div class="timeline">
+      <div class="tl"><div class="yr">2007 – PRESENT</div><h3>Freelance 3D Industrial Animator &amp; Video Producer</h3><p>CAD-to-photoreal machinery animation, product renders, architectural walkthroughs and AI promo films.</p></div>
+      <div class="tl"><div class="yr">1999 – 2006</div><h3>Founder &amp; Creative Director, Matreon Creations</h3><p>Ran a production studio and team: the animated music video for Chandrabindoo's "Juju", titles for Zee TV's "Johnny Aala Re", Bengali film titles, TV commercials and channel promos.</p></div>
+      <div class="tl" style="padding-bottom:0"><div class="yr">1995 – 1999</div><h3>Illustrator, 2D Animator &amp; Graphic Designer</h3><p>Hand-drawn 2D animation, illustration, logo design, book covers and photo restoration.</p></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-box">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>Have a machine to show the world?</h2>
+      <p>Tell me about your product and what the video should achieve. Email or WhatsApp me. I usually reply within 24 hours.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-primary" href="mailto:gopalmcdey@gmail.com?subject=Project%20enquiry">&#9993;&nbsp; gopalmcdey@gmail.com</a><a class="btn btn-wa" href="https://wa.me/918443046943?text=Hello%20Gopal%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp: +91 84430 46943</a></div>
+    </div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/gopaldey3d" target="_blank" rel="noopener">LinkedIn <span>/in/gopaldey3d &rarr;</span></a>
+      <a href="https://www.behance.net/deygopal" target="_blank" rel="noopener">Behance <span>/deygopal &rarr;</span></a>
+      <a href="https://www.upwork.com/freelancers/~01ad48296eb347d385" target="_blank" rel="noopener">Upwork <span>Hire me &rarr;</span></a>
+      <a href="https://www.fiverr.com/s/Zod23rm" target="_blank" rel="noopener">Fiverr <span>Hire me &rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Gopal Dey. All rights reserved.</span>
+    <span>AI-generated visuals are labelled; sample brands are fictional.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918443046943?text=Hello%20Gopal%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true">
+  <button class="x" aria-label="Close">&times;</button>
+  <button class="prev" aria-label="Previous">&#8249;</button>
+  <button class="next" aria-label="Next">&#8250;</button>
+  <div class="lb-inner"><div id="lbMedia"></div><div class="lb-cap" id="lbCap"></div></div>
+</div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const hdr=document.getElementById('top');
+const onScroll=()=>hdr.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll);onScroll();
+document.querySelectorAll('.nav ul a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav ul').classList.remove('show')));
+
+// filters
+const items=[...document.querySelectorAll('.item')];
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  items.forEach(i=>i.classList.toggle('hide',b.dataset.f!=='all'&&i.dataset.c!==b.dataset.f));
+});
+
+// lightbox
+const lb=document.getElementById('lb'),media=document.getElementById('lbMedia'),cap=document.getElementById('lbCap');
+let cur=-1;
+function vis(){return items.filter(i=>!i.classList.contains('hide'))}
+function show(el){
+  const v=vis();cur=v.indexOf(el);
+  const c=el.querySelector('.cap');
+  cap.textContent=c.childNodes[0].textContent+' · '+c.querySelector('small').textContent;
+  media.innerHTML=el.dataset.video
+    ?'<video src="'+el.dataset.video+'" controls autoplay playsinline></video>'
+    :'<img src="'+el.dataset.full+'" alt="">';
+  lb.classList.add('open');document.body.style.overflow='hidden';
+}
+function close(){lb.classList.remove('open');media.innerHTML='';document.body.style.overflow=''}
+function step(d){const v=vis();show(v[(cur+d+v.length)%v.length])}
+items.forEach(i=>i.onclick=()=>show(i));
+lb.querySelector('.x').onclick=close;
+lb.querySelector('.prev').onclick=e=>{e.stopPropagation();step(-1)};
+lb.querySelector('.next').onclick=e=>{e.stopPropagation();step(1)};
+lb.onclick=e=>{if(e.target===lb)close()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+</script>
+</body>
+</html>
